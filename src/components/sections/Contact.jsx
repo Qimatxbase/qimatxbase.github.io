@@ -24,7 +24,7 @@ export function Contact() {
     <section className="contact-section wrap" id="contact" aria-labelledby="contact-title">
       <div>
         <p className="eyebrow section-kicker">04 / LET'S CONNECT</p>
-        <h2 id="contact-title">Good questions<br />start a conversation.</h2>
+        <h2 id="contact-title">Let’s start<br />a conversation.</h2>
         <p>
           Have an analyst opportunity or a data problem in mind?<br />I'd be glad to hear about it.
         </p>
