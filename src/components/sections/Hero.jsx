@@ -15,8 +15,8 @@ export function Hero() {
           How you use data<br />shapes <em>your decisions.</em>
         </h1>
         <p className="hero-description">
-          I analyse complex datasets to uncover patterns and deliver clear,
-          actionable insights.
+          I focus on data while keeping people and context in mind, analysing
+          complex datasets to uncover patterns and deliver clear, actionable insights.
         </p>
         <div className="hero-actions">
           <a className="button button-primary" href="#work">
