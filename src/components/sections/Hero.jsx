@@ -12,12 +12,11 @@ export function Hero() {
           {" · DATA SCIENCE & ANALYTICS"}
         </p>
         <h1 id="hero-title">
-          From complex data<br />to <em>clearer decisions.</em>
+          How you use data<br />shapes <em>your decisions.</em>
         </h1>
         <p className="hero-description">
-          I’m looking for a Data Analyst role where I can clean and analyse
-          complex datasets, uncover patterns and communicate findings through
-          clear, interactive visualisations.
+          I analyse complex datasets to uncover patterns and deliver clear,
+          actionable insights.
         </p>
         <div className="hero-actions">
           <a className="button button-primary" href="#work">
@@ -43,7 +42,7 @@ export function Hero() {
         </nav>
         <div className="hero-footnote">
           <span className="line-mark" aria-hidden="true" />
-          <p>Python & SQL at the core.<br />Context, clarity and useful reporting throughout.</p>
+          <p>Context, clarity and useful reporting throughout.</p>
         </div>
       </div>
       <Education />
